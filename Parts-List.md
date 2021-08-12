@@ -7,6 +7,7 @@ The camera uses various different types of screws, off the shelf parts, and stoc
 Wherever possible I have linked to the exact source of the part I used, I had a pretty painless experience buying these parts, but I can't make any guarantees, buy at your own risk.
 
 
+
 ## Shutter
 
 The shutter used is [this miniature shutter](https://www.aliexpress.com/item/4000095046630.html?spm=a2g0n.orderlist-amp.item.4000095046630&aff_trace_key=&aff_platform=msite&m_page_id=759amp-zAFr9Yg7RfXAYhLike5Vag1626657720317&browser_id=&is_c=) the shutter needs to be modified, as it's too large to fit in the camera. Some of the plastic casing needs to be trimmed down. tutorial steps are here [unfinished]
@@ -61,4 +62,15 @@ I used M2x6 throughout the camera, with three M1.6 screws for the lens, and one 
 ## Stock Material
 
 Aside from 3d printed PLA, which I primed sanded and painted, I used [6082 2mm alumium stock](https://www.ebay.com/itm/112740193864?var=413237586241), 6082 because finding 6061 stock in Europe for a reasonable price was quite difficult. 
+
+# Main PCB Components
+
+I mill the pcb out of [dual sided PCB boards](https://www.aliexpress.com/item/32982995169.html?spm=a2g0s.9042311.0.0.55f94c4dG0YZZr)
+
+The camera runs primarily off of an [Arduino Nano Every](https://store.arduino.cc/arduino-nano-every), with a [MAX14870 Single Brushed DC Motor Driver Carrier](https://www.pololu.com/product/2961) to drive the motors. Using the 4 14250 batteries the camera operates at 14-16V. 
+
+The shutter circuit has a 2N2222 Transistor acting like a switch, and a 1k Ohm base resistor.
+There's also a 100uF capacitor across the power supply to reduce noise.
+
+ 
 
