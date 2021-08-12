@@ -72,5 +72,5 @@ The camera runs primarily off of an [Arduino Nano Every](https://store.arduino.c
 The shutter circuit has a 2N2222 Transistor acting like a switch, and a 1k Ohm base resistor.
 There's also a 100uF capacitor across the power supply to reduce noise.
 
- 
+A pdf of the schematic is [here](Chromium/Hardware/Electrical/Schematic v28.pdf) 
 
