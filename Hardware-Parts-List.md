@@ -4,6 +4,8 @@
 
 The camera uses various different types of screws, off the shelf parts, and stock material. This is the place to keep links and documentation regarding the materials necessary, other than the 3d printed components
 
+Wherever possible I have linked to the exact source of the part I used, I had a pretty painless experience buying these parts, but I can't make any guarantees, buy at your own risk.
+
 
 ## Shutter
 
@@ -59,3 +61,4 @@ I used M2x6 throughout the camera, with three M1.6 screws for the lens, and one 
 ## Stock Material
 
 Aside from 3d printed PLA, which I primed sanded and painted, I used [6082 2mm alumium stock](https://www.ebay.com/itm/112740193864?var=413237586241), 6082 because finding 6061 stock in Europe for a reasonable price was quite difficult. 
+
