@@ -43,7 +43,7 @@ Shutter plate and body connector [here](https://www.aliexpress.com/item/40002032
 ## IR sensor
 
 The camera uses an [Miniature Reflective Infrared Optical Sensor](https://www.adafruit.com/product/3930), you have to take it apart from its casing to separate the two pieces, ir led and ir sensor, you place the ir led in the back and the sensor in the camera. This acts as the frame counting mechanism.
-Detailed walkthrough [here](unfinished)
+Detailed walkthrough here(unfinished)
  
 
 ## Batteries
