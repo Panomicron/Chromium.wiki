@@ -40,6 +40,12 @@ IR LED Pogo Pins for the back [here](https://www.aliexpress.com/item/40001054498
 Pogo Pin for the body [here](https://www.aliexpress.com/item/4000528572282.html?spm=a2g0s.9042311.0.0.27424c4deWGiCr)
 Shutter plate and body connector [here](https://www.aliexpress.com/item/4000203259512.html?spm=a2g0s.9042311.0.0.27424c4deWGiCr)
 
+## IR sensor
+
+The camera uses an [Miniature Reflective Infrared Optical Sensor](https://www.adafruit.com/product/3930), you have to take it apart from its casing to separate the two pieces, ir led and ir sensor, you place the ir led in the back and the sensor in the camera. This acts as the frame counting mechanism.
+Detailed walkthrough [here](unfinished)
+ 
+
 ## Batteries
 
 The camera uses 4 [14250 lithium batteries ](https://www.aliexpress.com/item/32892705121.html?spm=a2g0s.9042311.0.0.27424c4dmjzmrv)
