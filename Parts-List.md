@@ -6,7 +6,9 @@ The camera uses various different types of screws, off the shelf parts, and stoc
 
 Wherever possible I have linked to the exact source of the part I used, I had a pretty painless experience buying these parts, but I can't make any guarantees, buy at your own risk.
 
+## Motors
 
+The motors used are [these](https://www.aliexpress.com/item/33014187601.html?spm=a2g0s.9042311.0.0.27424c4dm1atrA). Get the highest voltage lowest RPM you can for maximum torque.
 
 ## Shutter
 
